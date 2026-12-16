@@ -55,7 +55,6 @@ if (document.getElementById('form-paint')) {
             document.getElementById('res-paint').style.display = 'block';
             document.getElementById('mp-paint').style.display = 'block';
             document.getElementById('save-paint').classList.remove('hidden');
-            document.getElementById('save-details-paint').classList.remove('hidden');
             setMarketplaceLinks('paint', 'краска для стен');
             
             document.getElementById('save-paint').onclick = () => saveCalculation('paint', result);
@@ -83,7 +82,6 @@ if (document.getElementById('form-tile')) {
             document.getElementById('res-tile').style.display = 'block';
             document.getElementById('mp-tile').style.display = 'block';
             document.getElementById('save-tile').classList.remove('hidden');
-            document.getElementById('save-details-tile').classList.remove('hidden');
             setMarketplaceLinks('tile', 'керамическая плитка');
             
             document.getElementById('save-tile').onclick = () => saveCalculation('tile', result);
@@ -111,7 +109,6 @@ if (document.getElementById('form-wallpaper')) {
             document.getElementById('res-wallpaper').style.display = 'block';
             document.getElementById('mp-wallpaper').style.display = 'block';
             document.getElementById('save-wallpaper').classList.remove('hidden');
-            document.getElementById('save-details-wallpaper').classList.remove('hidden');
             setMarketplaceLinks('wallpaper', 'обои');
             
             document.getElementById('save-wallpaper').onclick = () => saveCalculation('wallpaper', result);
@@ -137,7 +134,6 @@ if (document.getElementById('form-floor')) {
             document.getElementById('res-floor').style.display = 'block';
             document.getElementById('mp-floor').style.display = 'block';
             document.getElementById('save-floor').classList.remove('hidden');
-            document.getElementById('save-details-floor').classList.remove('hidden');
             setMarketplaceLinks('floor', 'напольное покрытие');
             
             document.getElementById('save-floor').onclick = () => saveCalculation('floor', result);

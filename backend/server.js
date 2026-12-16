@@ -6,7 +6,7 @@ const jwt = require('jsonwebtoken');
 
 const app = express();
 const PORT = 3000;
-const SECRET_KEY = 'super_secret_key_for_university_project';
+const SECRET_KEY = process.env.JWT_SECRET || require('node:crypto').randomBytes(32).toString('hex');
 
 app.use(cors());
 app.use(express.json());

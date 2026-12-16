@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="UTF-8">
-    <title>Metrage | Мои расчеты</title>
+    <title>Metrage | Мои расчёты</title>
     <link rel="stylesheet" href="css/style.css">
     <style>
         .history-scroll-container {
@@ -192,16 +193,17 @@
             .doc-signatures .line { border-bottom: 1px solid #000; height: 20px; margin-bottom: 5px; }
         }
     </style>
+<link rel="stylesheet" href="css/design.css">
 </head>
 <body>
 <div class="container">
     <header class="no-print">
-        <a href="index.html" class="logo">Metrage</a>
+        <a href="index.html" class="logo"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3"><path d="M3 32V10L12 5l6 4 6-4 9 5v22l-9-5-6 4-6-4Z M12 5v22m12 0V5M18 9v22"/></svg>Metrage</a>
         <div class="auth-status">
             <span id="user-name" class="hidden"></span>
             <a href="login.html" id="btn-login" class="btn-auth">Войти</a>
             <button id="btn-logout" class="btn-auth btn-outline hidden" onclick="logout()">Выйти</button>
-            <a href="history.html" id="btn-history" class="btn-auth btn-outline hidden">Мои расчеты</a>
+            <a href="history.html" id="btn-history" class="btn-auth btn-outline hidden">Мои расчёты</a>
         </div>
     </header>
 
@@ -218,7 +220,7 @@
             
             <!-- Обновленный блок: заголовок и кнопка на одной линии -->
             <div class="history-page-header">
-                <h2>Мои сохраненные расчеты</h2>
+                <h2>Мои расчёты</h2>
                 <button id="btn-export-all" class="btn-auth" onclick="exportAllToPDF()" style="display: none;">Экспорт в PDF</button>
             </div>
         </div>
@@ -226,7 +228,7 @@
         <div class="bulk-actions no-print" id="bulk-actions-panel">
             <div class="bulk-controls">
                 <span>Выбрано расчетов: <strong id="selected-count">0</strong></span>
-                <button class="btn-delete-selected" onclick="deleteSelected()">🗑 Удалить выбранные</button>
+                <button class="btn-delete-selected" onclick="deleteSelected()">Удалить выбранные</button>
             </div>
             <div class="bulk-controls" style="border-top: 1px solid #bfdbfe; padding-top: 10px;">
                 <div class="export-settings">
@@ -424,7 +426,7 @@
                                 <div class="history-meta">
                                     <div class="history-date">${new Date(item.created_at).toLocaleDateString()}</div>
                                     <button class="btn-edit-expandable no-print" onclick="event.stopPropagation(); enableEdit(${item.id}, '${safeTitle}', '${safeDesc}')" title="Изменить">
-                                        <span class="icon">✏️</span>
+                                        <span class="icon">✎</span>
                                         <span class="text">Изменить</span>
                                     </button>
                                 </div>
