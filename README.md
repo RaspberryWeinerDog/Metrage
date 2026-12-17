@@ -77,3 +77,5 @@ The terminal should display the messages: "Server is running on http://localhost
 3. Launch the Frontend. Open the project root folder in VS Code (where the index.html file is located). Right-click on index.html and select "Open with Live Server".
 
 Status: Archive / Read-Only. The project is completed; development and changes are not planned.
+
+Status: Archive / Read-Only. The project is completed, no further development or changes are planned.
